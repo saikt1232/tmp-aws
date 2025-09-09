@@ -1,0 +1,47 @@
+{
+    "_aws": {
+        "Timestamp": 1757262076487,
+        "CloudWatchMetrics": [
+            {
+                "Namespace": "MyApp/API",
+                "Dimensions": [
+                    [
+                        "Route",
+                        "Environment"
+                    ]
+                ],
+                "Metrics": [
+                    {
+                        "Name": "request_count",
+                        "Unit": "Count"
+                    },
+                    {
+                        "Name": "request_latency_ms",
+                        "Unit": "Milliseconds"
+                    },
+                    {
+                        "Name": "payload_size_bytes",
+                        "Unit": "Bytes"
+                    },
+                    {
+                        "Name": "anomaly_count",
+                        "Unit": "Count"
+                    }
+                ]
+            }
+        ]
+    },
+    "request_count": 1,
+    "request_latency_ms": 0,
+    "payload_size_bytes": 43,
+    "Route": "unknown",
+    "Environment": "dev",
+    "requestId": "56934e86-cb69-4b1d-88fc-e98a23ef6684",
+    "anomaly_count": 1,
+    "anomaly_details": {
+        "vendor": "viasat",
+        "type": "error"
+    }
+}
+
+
